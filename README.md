@@ -38,6 +38,7 @@ To start the chat host and interact with the MCP server via the terminal, run:
     ```bash
     uv run host.py
     ```
+    
 ## 💬 Example Queries
 Once the terminal chat is running, try asking the agent:
 
