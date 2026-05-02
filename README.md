@@ -25,20 +25,20 @@ Make sure you have `uv` installed for dependency management.
 ### Installation
 1. Clone this repository to your local machine.
 2. Install the required dependencies:
-   ```bash
-   uv sync
-   ```
+```bash
+uv sync
+```
 3. Install the Playwright Chromium browser:
-    ```bash
-    uv run playwright install chromium
-    ```
+```bash
+ uv run playwright install chromium
+```
 
 ### Running the Project
 To start the chat host and interact with the MCP server via the terminal, run:
-    ```bash
-    uv run host.py
-    ```
-    
+```bash
+uv run host.py
+```
+
 ## 💬 Example Queries
 Once the terminal chat is running, try asking the agent:
 
