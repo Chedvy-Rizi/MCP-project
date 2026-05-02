@@ -33,6 +33,15 @@ uv sync
  uv run playwright install chromium
 ```
 
+### 🔑 Environment Setup
+This project uses Anthropic's Claude as the reasoning agent. You will need an Anthropic API key to run the host successfully.
+
+1. Create a `.env` file in the root directory of the project.
+2. Add your API key to the file like this:
+```env
+ANTHROPIC_API_KEY=your_api_key_here
+```
+
 ### Running the Project
 To start the chat host and interact with the MCP server via the terminal, run:
 ```bash
